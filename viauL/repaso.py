@@ -28,7 +28,9 @@ def main():
     #except ValueError:
         #print("Falle por tipo de datos")
     except Exception as e:
-        print("")
+        print("El programa fallo por otro problema", e)
+    finally:
+        print("El programa finalizo")
 
 if __name__ == "__main__":
     main()
