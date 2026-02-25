@@ -10,6 +10,7 @@ def main ():
     producto["Precio"] = precio
     producto["Cantidad"] = cantidad
     print("El diccionario es:", producto)
+    print("Finalizo el programa")
 
 if __name__ == '__main__':
     main()
